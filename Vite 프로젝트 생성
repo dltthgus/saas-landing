@@ -1,0 +1,3 @@
+npm create vite@latest saas-landing -- --template react-ts
+cd saas-landing
+npm install
