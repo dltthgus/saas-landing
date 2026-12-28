@@ -1,10 +1,10 @@
-import Hero from './components/Hero';
-import Features from './components/Features';
-import Pricing from './components/Pricing';
-import FAQ from './components/FAQ';
-import CTA from './components/CTA';
-import Footer from './components/Footer';
-import './App.css';
+import Hero from './components/hero';
+import Features from './components/features';
+import Pricing from './components/pricing';
+import FAQ from './components/faq';
+import CTA from './components/cta';
+import Footer from './components/footer';
+import './app.css';
 
 function App() {
   return (
